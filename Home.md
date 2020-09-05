@@ -1,7 +1,7 @@
 Welcome to the gitci_app wiki!
 
 
-this is ok [[_table_]]
+this is ok [[table]]
 
 
 | Command | Description |
