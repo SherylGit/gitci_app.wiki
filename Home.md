@@ -1,6 +1,9 @@
 Welcome to the gitci_app wiki!
 
 
+this is ok [[gittable]
+
+
 this is ok [[gittable]]
 
 
